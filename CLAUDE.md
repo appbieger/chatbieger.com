@@ -5,17 +5,18 @@ gehostet über **GitHub Pages**. Es ist **öffentlich** und bewusst unabhängig
 vom Produkt-Monorepo (`~/chatbieger-app`) — kein gemeinsamer Build, keine
 npm-Workspace-Verknüpfung.
 
-## Stand: Landing für v2 ist live
+## Stand: nur das WordPress-Plugin (seit 28.11.2026)
 
-Die Baustellen-Phase ist vorbei: `index.html` ist die aus der v2-Vision
-abgeleitete Landingpage. Die vollständige v1-Website liegt weiterhin im
-Branch **`v1.0`** dieses Repos.
+`index.html` zeigt ausschließlich das WordPress-Plugin ChatBieger und nur, was
+es tatsächlich kann. Quelle der Wahrheit dafür ist `~/chatbieger-wp`
+(`chatbieger/readme.txt`, deutsche Begriffe aus `dev/i18n/de.py`, Screenshots
+aus `directory-assets/`). Neue Plugin-Funktionen erst hier nennen, wenn sie
+veröffentlicht sind.
 
-Preise und Tarifaussagen kommen aus den Entscheidungen des Produkt-Repos
-(`docs/entscheidungen/0004` Preis, `0006` Datenhoheit als Tarifgrenze) —
-Änderungen dort werden hier nachgezogen, nie hier erfunden. Der
-Professional-Preis steht bewusst öffentlich auf der Seite; Enterprise
-bleibt „auf Anfrage".
+Ältere Stände liegen in Branches: **`v1.0`** (erste Website) und **`v2.0`**
+(Landing für die v2-Vision mit Kommunen-, Handwerk-, Hausverwaltungs- und
+Unterlagen-Seiten). Die Abschnitte unten beziehen sich auf diese ältere
+Produktlinie.
 
 ## Quelle der Wahrheit für Inhalte und Design
 

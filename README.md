@@ -5,8 +5,8 @@ gehostet über GitHub Pages.
 
 Live: <https://chatbieger.com> (Unterseiten: [Impressum](https://chatbieger.com/impressum.html) ·
 [Datenschutz](https://chatbieger.com/datenschutz.html) ·
-[Kontakt](https://chatbieger.com/kontakt.html)) — verlinkt auf die
-öffentliche Demo <https://chat.demo.chatbieger.com>.
+[Kontakt](https://chatbieger.com/kontakt.html)). Zeigt das WordPress-Plugin ChatBieger;
+ältere Stände in den Branches `v1.0` und `v2.0`.
 
 Inhaltliche Quelle (Mission, Messaging, Design) ist das Produkt-Repo —
 siehe `CLAUDE.md`.
